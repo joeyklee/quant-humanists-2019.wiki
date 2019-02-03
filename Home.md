@@ -4,6 +4,8 @@ Welcome to the quant-humanists-2019 wiki!
 > The assignments for each week are listed in the week they are assigned. This is just an index to help you find them easier. 
 
 
+## Tutorials
+> A list of tutorials developed for this class
 
 
 ## Related News & Relevant Links
