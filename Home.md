@@ -3,6 +3,10 @@ Welcome to the quant-humanists-2019 wiki!
 ## Assignments
 > The assignments for each week are listed in the week they are assigned. This is just an index to help you find them easier. 
 
+- [Assignment #1: Data Double](https://github.com/joeyklee/quant-humanists-2019/blob/master/WEEK_01.md#assignment-1-due-week-02-february-04-2019) // 📬 [Submission](https://github.com/joeyklee/quant-humanists-2019/issues/3)
+
+
+
 
 ## Tutorials
 > A list of tutorials developed for this class
