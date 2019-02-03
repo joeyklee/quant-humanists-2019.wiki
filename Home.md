@@ -1,1 +1,10 @@
 Welcome to the quant-humanists-2019 wiki!
+
+## Assignments
+> The assignments for each week are listed in the week they are assigned. This is just an index to help you find them easier. 
+
+
+
+
+## Related News & Relevant Links
+> A list of links related to or adjacent to the course. Mostly happenings in the tech/design world related to personal data, various forms of tracking, etc. You might think of this as the current events list.
