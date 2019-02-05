@@ -5,6 +5,8 @@ Welcome to the quant-humanists-2019 wiki!
 
 - [Assignment #1: Data Double](https://github.com/joeyklee/quant-humanists-2019/blob/master/WEEK_01.md#assignment-1-due-week-02-february-04-2019) // 📬 [Submission](https://github.com/joeyklee/quant-humanists-2019/issues/3)
 
+- [Assignment #2: Dear Data](https://github.com/joeyklee/quant-humanists-2019/blob/master/WEEK_02.md#assignment-2-due-week-03-11-feb-2019-dear-data) // 📬 [Submission](https://github.com/joeyklee/quant-humanists-2019/issues/8)
+
 
 
 
