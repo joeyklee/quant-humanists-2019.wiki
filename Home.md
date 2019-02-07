@@ -16,3 +16,6 @@ Welcome to the quant-humanists-2019 wiki!
 
 ## Related News & Relevant Links
 > A list of links related to or adjacent to the course. Mostly happenings in the tech/design world related to personal data, various forms of tracking, etc. You might think of this as the current events list.
+
+- [Explainer: Workplace Monitoring & Surveillance](https://datasociety.net/output/explainer-workplace-monitoring-surveillance/)
+- [Explainer: Algorithmic Management in the Workplace](https://datasociety.net/output/explainer-algorithmic-management-in-the-workplace/) 
